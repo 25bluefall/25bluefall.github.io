@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b13">
+<meta name="description" content="Independent game studio behind Poker Rush, Proyecto Abismo, Proyecto Moon and Jugada Muerta.">
+<title>25bluefall — Independent game studio</title>
+<link rel="icon" href="assets/studio/favicon.png">
+<style>
+:root{color-scheme:dark;--ink:#080b13;--gold:#e8c785;--muted:#b3bfd3;--line:#28334a;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 12%,#111c35 0,transparent 45rem),var(--ink);color:#f4f2ee;font:16px/1.55 var(--sans)}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img{display:block;max-width:100%}button:focus-visible,a:focus-visible{outline:2px solid #9cc7ff;outline-offset:4px}[hidden]{display:none!important}
+.wrap{width:min(100% - 3rem,1380px);margin:auto}.mast{position:sticky;top:0;z-index:5;background:#080a11f0;backdrop-filter:blur(12px);border-bottom:1px solid #bfa26b31}.mast .wrap{min-height:80px;display:flex;align-items:center;gap:1.4rem}.brand{display:flex;align-items:center;gap:.7rem;margin-right:auto}.brand img{width:60px;height:60px;object-fit:contain}.brand span{font-size:.64rem;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:#d8dcea;max-width:11em;border-left:1px solid var(--line);padding-left:.75rem}
+nav{display:flex;align-items:center;gap:clamp(.8rem,2.5vw,2.5rem)}nav a{padding:.5rem 0;color:#c7cddd;font-size:.88rem;white-space:nowrap}nav a:hover,nav a[aria-current]{color:var(--gold)}nav a[aria-current]{box-shadow:0 1px #d8b471,0 5px 12px -7px #7fb5ff}.lang{display:flex;border:1px solid #746347;border-radius:.35rem;overflow:hidden}.lang button,.menu{color:#e6e9ef;border:0;background:transparent;padding:.35rem .55rem;font-size:.75rem}.lang button[aria-pressed=true]{background:var(--gold);color:#171007;font-weight:750}.menu{display:none;border:1px solid var(--line);border-radius:4px}
+main{min-height:70vh}section.page{padding:clamp(2.4rem,5vw,5.5rem) 0 3.6rem}.home-grid{display:grid;grid-template-columns:5fr 8.1fr;align-items:center;gap:clamp(1.5rem,4vw,4.5rem)}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08}h1{font-size:clamp(2.8rem,5vw,5.35rem);letter-spacing:-.055em}.eyebrow{font-size:.69rem;letter-spacing:.21em;text-transform:uppercase;color:var(--gold);font-weight:680}.intro h1{margin:.6rem 0 1.1rem}.intro p,.lede{color:var(--muted);max-width:58ch}.values{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem 1.1rem;margin:1.4rem 0 0;padding:0;list-style:none}.values li{display:flex;align-items:center;gap:.5rem;font-size:.79rem;color:#d7deec}.values b{color:var(--gold);font-weight:400;font-size:1.15rem}
+.feature{position:relative;background:#090e19;border:1px solid #887044a2;border-radius:12px;overflow:hidden;box-shadow:0 22px 80px #0006,0 0 35px #527bb01c}.feature a:first-child{display:block}.feature img{width:100%;height:auto;transition:filter .25s}.feature a:hover img{filter:brightness(1.11)}.feature-band{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;padding:.85rem clamp(.75rem,2vw,1.3rem);background:linear-gradient(110deg,#0c1529,#070a12)}.feature-band .eyebrow{margin-right:auto;white-space:nowrap}.button{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:43px;padding:.5rem .95rem;border:1px solid #626c80;border-radius:5px;background:#11192a;color:#f4f0e8;font-size:.82rem;font-weight:650;white-space:nowrap}.button:hover{border-color:var(--gold);background:#1d2a43}.primary{border-color:#d2ad6e;background:#e9ca8d;color:#171009}.primary:hover{background:#f4ddad}
+.division{display:flex;align-items:center;gap:1rem;margin:clamp(2.3rem,5vw,4.6rem) 0 1.15rem}.division:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#57739f80,transparent)}h2{font-size:clamp(1.85rem,3.4vw,3.05rem)}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.8rem,1.5vw,1.4rem)}.project{position:relative;isolation:isolate;overflow:hidden;border:1px solid #516481;border-radius:10px;aspect-ratio:1.8;background:#101729}.project img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.project:hover img{transform:scale(1.04)}.project:after{content:"";position:absolute;inset:0;background:linear-gradient(12deg,#05070df3 0,transparent 61%);pointer-events:none}.project div{position:absolute;z-index:1;bottom:0;left:0;padding:clamp(.65rem,1.8vw,1.5rem)}.project h3{font-size:clamp(1.4rem,2.45vw,2.4rem);text-shadow:0 2px 10px #000}.project .eyebrow{display:block;margin-top:.35rem;font-size:.61rem}
+.section-title{margin:.55rem 0 1.3rem}.section-title+p{margin-bottom:1.7rem}.poker-head{display:grid;grid-template-columns:1fr 1.34fr;gap:clamp(1.2rem,4vw,4rem);align-items:center}.poker-head .title-image{width:min(100%,29rem);height:auto;margin:.8rem 0 1.4rem}.poker-head .app-icon{width:60px;height:60px;border-radius:13px}.poker-head .lede{margin-bottom:1.15rem}.button-row{display:flex;gap:.7rem;flex-wrap:wrap}.modes{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.mode,.facts{padding:1rem 1.1rem;background:#101623;border:1px solid var(--line);border-radius:8px}.mode h3{color:var(--gold);font-size:1.2rem}.mode p{color:var(--muted);font-size:.85rem;margin-top:.55rem}.shots{display:grid;grid-template-columns:repeat(8,1fr);gap:.7rem}.shot{padding:0;border:1px solid var(--line);border-radius:7px;overflow:hidden;background:#101823}.shot:hover{border-color:var(--gold)}.shot img{width:100%;height:auto}.gallery-dialog{border:1px solid #52647d;border-radius:9px;background:#080b13;color:#fff;padding:1rem;max-width:min(92vw,760px);max-height:94vh}.gallery-dialog::backdrop{background:#000d}.gallery-dialog img{height:68vh;width:auto;max-width:100%;object-fit:contain;margin:auto}.gallery-dialog p{text-align:center;margin:.5rem 0}.gallery-controls{display:flex;gap:.65rem;flex-wrap:wrap;justify-content:center}.gameplay{display:block;background:#080b13;width:min(100%,20rem);max-height:650px;border:1px solid var(--line);border-radius:8px}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:.43rem 1.2rem;width:min(100%,40rem);margin:1.4rem 0}.facts dt{color:var(--gold)}.facts dd{margin:0}.downloads{display:flex;gap:.65rem;flex-wrap:wrap}.sitefoot{border-top:1px solid var(--line);color:var(--muted);font-size:.84rem}.sitefoot .wrap{display:flex;justify-content:space-between;gap:1.5rem;padding:1.4rem 0}.sitefoot a:hover{color:var(--gold)}
+@media(max-width:930px){.home-grid,.poker-head{grid-template-columns:1fr;gap:1.5rem}.intro{max-width:650px}.values{max-width:360px}.modes{grid-template-columns:repeat(2,1fr)}.shots{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:700px){.wrap{width:min(100% - 1.5rem,1380px)}.mast .wrap{min-height:66px;gap:.7rem}.brand img{width:46px;height:46px}.brand span{font-size:.59rem}.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:100%;padding:.7rem 1rem;background:#0b111f;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:.75rem 1.1rem}nav.open{display:flex}.project-grid{grid-template-columns:1fr}.project{aspect-ratio:1.85}.project div{padding:1rem}.project h3{font-size:1.9rem}.feature-band .eyebrow{flex-basis:100%}.feature-band .button{flex:1}.shots{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+<a href="#home" class="brand" aria-label="25bluefall"><img src="assets/studio/logo.png" alt="25bluefall" width="60" height="60"><span data-es="Estudio independiente de videojuegos">Independent game studio</span></a>
+<button type="button" class="menu" aria-controls="navigation" aria-expanded="false" data-es="Menú">Menu</button>
+<nav id="navigation" aria-label="Main navigation" data-es-label="Navegación principal">
+<a href="#home" aria-current="page" data-es="Inicio">Home</a><a href="#poker-rush">Poker Rush</a><a href="#games" data-es="Juegos">Games</a><a href="#press-kit">Press Kit</a><a href="#about" data-es="Nosotros">About</a>
+</nav>
+<div class="lang" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-lang="es" aria-pressed="false" aria-label="Español">ES</button></div>
+</div></header>
+<main class="wrap">
+<section class="page" id="home">
+<div class="home-grid">
+<div class="intro">
+<div class="eyebrow">25bluefall</div>
+<h1 data-es="Estudio independiente de videojuegos">Independent game studio</h1>
+<p data-es="Creamos videojuegos originales con identidad propia, desde las mecánicas hasta el arte y la música.">We make original games with a distinct identity, from their mechanics to their art and music.</p>
+<ul class="values"><li><b aria-hidden="true">◇</b><span data-es="Calidad en cada juego">Quality in every game</span></li><li><b aria-hidden="true">♧</b><span data-es="Respeto al jugador">Respect for players</span></li><li><b aria-hidden="true">✧</b><span data-es="Libertad creativa">Creative freedom</span></li><li><b aria-hidden="true">♢</b><span data-es="Identidad propia">A distinct identity</span></li></ul>
+</div>
+<div class="feature">
+<a href="#poker-rush"><img src="assets/games/poker-rush/banner.webp" width="1024" height="500" alt="Poker Rush"></a>
+<div class="feature-band"><span class="eyebrow" data-es="Ya disponible · Android">Available now · Android</span><a class="button primary" href="https://play.google.com/store/apps/details?id=com.bluefall25.pokerrush">Google Play ↗</a><a class="button" href="#poker-rush" data-es="Conoce más">Learn more</a></div>
+</div>
+</div>
+<div class="division"><h2 data-es="Próximos proyectos">Upcoming projects</h2></div>
+<div class="project-grid" data-projects></div>
+</section>
+<section class="page" id="poker-rush" hidden>
+<div class="poker-head">
+<div><img class="app-icon" src="assets/games/poker-rush/icon.png" alt="" width="60" height="60"><h1><img class="title-image" src="assets/games/poker-rush/logo.png" alt="Poker Rush" width="1608" height="333"></h1><p class="lede" data-es="Combina tus cartas, defiende tus puntos de vida y reserva recursos para el ataque. En cada duelo, las manos de póker se convierten en poder de combate.">Build hands, defend your hit points, and save cards for the attack. In every duel, poker combinations become combat power.</p><div class="button-row"><a class="button primary" href="https://play.google.com/store/apps/details?id=com.bluefall25.pokerrush">Google Play ↗</a><a class="button" href="#press-kit">Press Kit</a></div></div>
+<figure class="feature"><img src="assets/games/poker-rush/banner.webp" width="1024" height="500" alt="Poker Rush"></figure>
+</div>
+<div class="division"><h2 data-es="Modos de juego">Game modes</h2></div>
+<div class="modes">
+<article class="mode"><h3 data-es="Aventura">Adventure</h3><p data-es="Enfrenta rivales y jefes con habilidades propias.">Face rivals and bosses with distinct abilities.</p></article>
+<article class="mode"><h3 data-es="Infinito">Infinite</h3><p data-es="Elige la dificultad y encadena duelos.">Choose a difficulty and play a continuous series of duels.</p></article>
+<article class="mode"><h3 data-es="Sendas">Trails</h3><p data-es="Avanza por rutas con encuentros y recompensas.">Follow routes with encounters and rewards.</p></article>
+<article class="mode"><h3 data-es="Eventos">Events</h3><p data-es="Juega encuentros de temporada.">Play themed seasonal encounters.</p></article>
+</div>
+<div class="division"><h2 data-es="Capturas del juego">Screenshots</h2></div>
+<div class="shots" id="shots"></div>
+<div class="division"><h2 data-es="Duelo contra Cthulhu">Cthulhu duel</h2></div>
+<video class="gameplay" controls playsinline preload="none" src="assets/games/poker-rush/cthulhu.mp4" poster="assets/games/poker-rush/screenshots/01-cthulhu-duel.webp"></video>
+</section>
+<section class="page" id="games" hidden>
+<h1 class="section-title" data-es="Juegos">Games</h1>
+<div class="division"><h2 data-es="Disponible para Android">Available on Android</h2></div>
+<figure class="feature" style="max-width:750px"><a href="#poker-rush"><img src="assets/games/poker-rush/banner.webp" width="1024" height="500" alt="Poker Rush"></a></figure>
+<div class="division"><h2 data-es="En desarrollo">In development</h2></div>
+<div class="project-grid" data-projects></div>
+</section>
+<section class="page" id="press-kit" hidden>
+<div class="eyebrow">Poker Rush</div>
+<h1 class="section-title">Press Kit</h1>
+<p class="lede" data-es="Material oficial de Poker Rush para medios, periodistas y creadores de contenido.">Official Poker Rush assets for press and content creators.</p>
+<dl class="facts"><dt data-es="Desarrollador">Developer</dt><dd>25bluefall</dd><dt data-es="Plataforma">Platform</dt><dd>Android</dd><dt data-es="Género">Genre</dt><dd data-es="Duelos estratégicos de cartas">Strategic card duels</dd><dt data-es="Estado">Status</dt><dd data-es="Disponible">Available</dd><dt data-es="Precio">Price</dt><dd data-es="Gratuito, con anuncios y compras opcionales">Free with ads and optional in-app purchases</dd><dt>Google Play</dt><dd><a href="https://play.google.com/store/apps/details?id=com.bluefall25.pokerrush" data-es="Ver ficha ↗">View listing ↗</a></dd></dl>
+<div class="division"><h2 data-es="Descargas">Downloads</h2></div>
+<div class="downloads">
+<a class="button primary" href="assets/press-kit/poker-rush/poker-rush-press-kit.zip" download data-es="Press Kit completo · ZIP">Full Press Kit · ZIP</a>
+<a class="button" href="assets/press-kit/poker-rush/factsheet-en.txt" download data-es="Ficha en inglés">English factsheet</a>
+<a class="button" href="assets/press-kit/poker-rush/factsheet-es.txt" download data-es="Ficha en español">Spanish factsheet</a>
+<a class="button" href="assets/games/poker-rush/logo.png" download data-es="Logotipo">Game logo</a>
+<a class="button" href="assets/games/poker-rush/icon.png" download data-es="Icono">App icon</a>
+<a class="button" href="assets/games/poker-rush/feature-1024x500.png" download data-es="Gráfico promocional">Feature graphic</a>
+<a class="button" href="assets/games/poker-rush/cthulhu.mp4" download data-es="Video de partida">Gameplay video</a>
+</div>
+<div class="division"><h2 data-es="Capturas originales">Original screenshots</h2></div>
+<div class="downloads" id="shot-downloads"></div>
+</section>
+<section class="page" id="about" hidden>
+<div class="eyebrow">25bluefall</div>
+<h1 class="section-title" data-es="Sobre el estudio">About the studio</h1>
+<p class="lede" data-es="Somos un estudio independiente dedicado a crear videojuegos originales. Cuidamos el arte, el sonido y las mecánicas de cada proyecto, y buscamos que el tiempo que le dediques a cada partida valga la pena. Exploramos distintos géneros para que cada juego desarrolle su propia personalidad.">We are an independent studio dedicated to original video games. We pay close attention to the art, sound, and mechanics of each project, and aim to make the time you spend playing worthwhile. We explore different genres so each game develops its own personality.</p>
+<a class="button" href="https://25bluefall.itch.io/">25bluefall · itch.io ↗</a>
+</section>
+</main>
+<footer class="sitefoot"><div class="wrap"><span>© 25bluefall</span><div class="button-row"><a href="https://sites.google.com/view/25bluefall/p%C3%A1gina-principal" data-es="Privacidad">Privacy</a><a href="https://25bluefall.itch.io/">itch.io ↗</a></div></div></footer>
+<dialog class="gallery-dialog" id="gallery" aria-labelledby="shot-label">
+<img alt=""><p id="shot-label"></p>
+<div class="gallery-controls"><button class="button" type="button" data-step="-1" data-es="Anterior">Previous</button><button class="button" type="button" data-step="1" data-es="Siguiente">Next</button><button class="button" type="button" id="close-gallery" data-es="Cerrar">Close</button></div>
+</dialog>
+<script>
+const base = 'assets/games/poker-rush/';
+const projects = [
+  ['proyecto-abismo', 'Proyecto Abismo'],
+  ['proyecto-moon', 'Proyecto Moon'],
+  ['jugada-muerta', 'Jugada Muerta']
+];
+for (const grid of document.querySelectorAll('[data-projects]')) {
+  grid.innerHTML = projects.map(([slug, name]) =>
+    '<article class="project"><img src="assets/games/' + slug +
+    '/banner.webp" alt="" width="1672" height="941"><div><h3>' + name +
+    '</h3><span class="eyebrow" data-es="En desarrollo">In development</span></div></article>'
+  ).join('');
+}
+
+const screens = [
+  ['01_Cthulhu_Duel', 'Cthulhu duel', 'Duelo contra Cthulhu'],
+  ['02_Azathoth_Final_Phase', 'Azathoth final phase', 'Fase final de Azathoth'],
+  ['03_Tezcatlipoca_Final_Boss', 'Tezcatlipoca boss fight', 'Combate contra Tezcatlipoca'],
+  ['04_Hidden_Gods_Adventure', 'Hidden Gods adventure', 'Aventura Dioses ocultos'],
+  ['05_Trails', 'Trails', 'Sendas'],
+  ['06_Path_to_the_Underworld_Map', 'Underworld trail map', 'Mapa de la senda al inframundo'],
+  ['07_Seasonal_Events', 'Seasonal events', 'Eventos de temporada'],
+  ['08_Day_of_the_Dead_Map', 'Day of the Dead map', 'Mapa de Día de Muertos']
+];
+function screenshot(file, original = false) {
+  return base + 'screenshots/' + (original ? file + '.png' : file.toLowerCase().replaceAll('_','-') + '.webp');
+}
+document.querySelector('#shots').innerHTML = screens.map(([file, en, es], index) =>
+  '<button class="shot" type="button" data-shot="' + index + '" aria-label="' + en +
+  '" data-es-label="' + es + '"><img loading="lazy" src="' + screenshot(file) + '" alt=""></button>'
+).join('');
+document.querySelector('#shot-downloads').innerHTML = screens.map(([file, en, es]) =>
+  '<a download class="button" href="' + screenshot(file, true) + '" data-es="' + es + '">' + en + '</a>'
+).join('');
+const strings = [...document.querySelectorAll('[data-es]')].map(el => [el, el.textContent, el.dataset.es]);
+const labels = [...document.querySelectorAll('[data-es-label]')].map(el => [el, el.getAttribute('aria-label'), el.dataset.esLabel]);
+const gallery = document.querySelector('#gallery');
+let currentShot = 0;
+let language = 'en';
+function showShot(index) {
+  currentShot = (index + screens.length) % screens.length;
+  const [file, en, es] = screens[currentShot];
+  const caption = language === 'es' ? es : en;
+  const img = gallery.querySelector('img');
+  img.src = screenshot(file, true);
+  img.alt = caption;
+  document.querySelector('#shot-label').textContent = caption + ' · ' + (currentShot + 1) + ' / ' + screens.length;
+}
+function setLanguage(value) {
+  language = value === 'es' ? 'es' : 'en';
+  document.documentElement.lang = language;
+  document.title = language === 'es' ? '25bluefall — Estudio independiente de videojuegos' : '25bluefall — Independent game studio';
+  for (const [el, en, es] of strings) el.textContent = language === 'es' ? es : en;
+  for (const [el, en, es] of labels) el.setAttribute('aria-label', language === 'es' ? es : en);
+  for (const button of document.querySelectorAll('[data-lang]')) button.setAttribute('aria-pressed', button.dataset.lang === language);
+  if (gallery.open) showShot(currentShot);
+  try { localStorage.setItem('25bluefall-language', language); } catch {}
+}
+for (const button of document.querySelectorAll('[data-lang]')) button.addEventListener('click', () => setLanguage(button.dataset.lang));
+try { setLanguage(localStorage.getItem('25bluefall-language')); } catch { setLanguage('en'); }
+for (const button of document.querySelectorAll('[data-shot]')) {
+  button.addEventListener('click', () => {
+    showShot(Number(button.dataset.shot));
+    gallery.showModal();
+  });
+}
+for (const button of gallery.querySelectorAll('[data-step]')) button.addEventListener('click', () => showShot(currentShot + Number(button.dataset.step)));
+document.querySelector('#close-gallery').addEventListener('click', () => gallery.close());
+gallery.addEventListener('keydown', event => {
+  if (event.key === 'ArrowRight') showShot(currentShot + 1);
+  if (event.key === 'ArrowLeft') showShot(currentShot - 1);
+});
+const menu = document.querySelector('.menu');
+const nav = document.querySelector('nav');
+menu.addEventListener('click', () => menu.setAttribute('aria-expanded', nav.classList.toggle('open')));
+const pages = [...document.querySelectorAll('.page')];
+function route() {
+  const page = pages.find(section => '#' + section.id === location.hash) || pages[0];
+  for (const section of pages) section.hidden = section !== page;
+  for (const link of nav.querySelectorAll('a')) {
+    if (link.hash === '#' + page.id) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+  nav.classList.remove('open');
+  menu.setAttribute('aria-expanded', 'false');
+  if (page.id !== 'poker-rush') document.querySelector('.gameplay').pause();
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>
