@@ -1,0 +1,26 @@
+Poker Rush — Press kit
+
+Title: Poker Rush
+Developer: 25bluefall
+Platform: Android
+Genre: Strategic card duels
+Business model: Free to play with ads and optional in-app purchases
+Google Play: https://play.google.com/store/apps/details?id=com.bluefall25.pokerrush
+Studio: https://25bluefall.itch.io/
+
+Short description
+Poker Rush turns poker hands into attacks and defenses in strategic card duels.
+
+Long description
+In Poker Rush, every hand is a combat decision. Build combinations to beat your opponent's hand, protect your hit points, and save cards for the attack phase. Jokers and multipliers shift the stakes as a duel progresses. Face a range of rivals, explore trails, and build a collection of avatars, card backs, boards, and jokers.
+
+Game modes
+- Adventure: take on themed encounters and bosses with distinct abilities.
+- Infinite: choose your difficulty and play a continuous series of duels.
+- Trails: follow routes with consecutive encounters and rewards.
+- Events: play seasonal encounters with themed characters and settings.
+
+Assets
+graphics/ contains the in-game title, the Google Play app icon, and the final promotional feature graphic.
+screenshots/ contains the eight original screenshots prepared for Google Play.
+The Cthulhu comeback duel is available as a separate download on the Press Kit page.

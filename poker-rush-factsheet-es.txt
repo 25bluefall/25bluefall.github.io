@@ -1,0 +1,26 @@
+Poker Rush — Kit de prensa
+
+Título: Poker Rush
+Desarrollador: 25bluefall
+Plataforma: Android
+Género: Duelos estratégicos de cartas
+Modelo comercial: Gratuito con publicidad y compras opcionales dentro del juego
+Google Play: https://play.google.com/store/apps/details?id=com.bluefall25.pokerrush
+Estudio: https://25bluefall.itch.io/
+
+Descripción corta
+Poker Rush convierte las combinaciones del póker en ataques y defensas para duelos estratégicos de cartas.
+
+Descripción extensa
+En Poker Rush, cada mano plantea una decisión de combate. Combina tus cartas para superar la jugada rival, defiende tus puntos de vida y reserva recursos para la fase de ataque. Los comodines y los multiplicadores cambian el valor de tus decisiones conforme avanza el duelo. Enfréntate a distintos rivales, explora rutas y amplía tu colección de avatares, dorsos, tableros y comodines.
+
+Modos de juego
+- Aventura: supera una sucesión de encuentros temáticos y enfréntate a jefes con habilidades propias.
+- Infinito: encadena duelos y elige el nivel de dificultad.
+- Sendas: avanza por rutas con encuentros sucesivos y recompensas.
+- Eventos: juega encuentros de temporada con personajes y escenarios temáticos.
+
+Recursos
+graphics/ contiene el título del menú del juego, el icono de Google Play y el gráfico promocional final.
+screenshots/ contiene las ocho capturas originales preparadas para Google Play.
+La partida contra Cthulhu se descarga por separado desde la página del Press Kit.
